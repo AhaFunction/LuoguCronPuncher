@@ -11,7 +11,7 @@ const fmt = new Intl.DateTimeFormat('zh-CN', {
     dateStyle: 'short'
 });
 
-async function runPuncher(isForced = true) {
+async function runPuncher(isForced = false) {
 
     console.log(`START\n${new Date()}`);
     try {
