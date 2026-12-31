@@ -2,7 +2,7 @@
 - 依赖crontab，实现洛谷自动定时打卡
 - 已打卡自动获取打卡结果
 - 使用用户名，密码登录，支持多个用户
-- 验证码识别器来自[LuoguCaptchaRecognizer](https://github.com/AhaFunction/LuoguCronPuncher)
+- 验证码识别器来自[LuoguCaptchaRecognizer](https://github.com/AhaFunction/LuoguCronPuncher)，人工识别器方便调试
 ## 使用
 - 工作文件夹（WORKSPACE）组织如下
 <img width="407" height="265" alt="image" src="https://github.com/user-attachments/assets/e6106b23-43f4-483c-a0e6-e4d15efa9418" />
